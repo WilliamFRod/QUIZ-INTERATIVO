@@ -1,0 +1,95 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(120deg, #0077ff, #00d4ff);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.btn-grid {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+button {
+  background: #fff;
+  color: #0077ff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background: #0077ff;
+  color: #fff;
+}
+
+.hide {
+  display: none;
+}
+
+#username {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  width: 80%;
+  margin-bottom: 15px;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* Destaque de alternativa selecionada */
+.btn.selected {
+  background-color: #007bff;
+  color: white;
+  transform: scale(1.05);
+  border: 2px solid #004a99;
+}
+
+/* Resultado */
+#result-page {
+  text-align: center;
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(0,0,0,0.2);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+#result-page button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  font-size: 16px;
+}
+
+/* Correção final */
+.btn.correct {
+  background-color: #00c853 !important;
+  color: white;
+}
+
+.btn.wrong {
+  background-color: #e53935 !important;
+  color: white;
+}
